@@ -37,6 +37,13 @@ yolo-computer-vision-assignment/
 
 ---
 
+## Observed Validation Results (Best Weights)
+
+- **Subtask 1 (`Fire & Smoke v14`):** Precision `0.6603` | Recall `0.5378` | mAP@50 `0.5843` | mAP@50-95 `0.2796`
+- **Subtask 4 (`Neural Ocean v3`):** Precision `0.7716` | Recall `0.7509` | mAP@50 `0.7882` (peak `0.7922`) | mAP@50-95 `0.5007`
+
+---
+
 ## Notes on Reproducibility & Security
 - Roboflow datasets are downloaded programmatically using `ROBOFLOW_API_KEY` from **Google Colab Secrets** (`google.colab.userdata`) or environment variables — no API keys are hardcoded in the notebooks.
 - All four notebooks include step-by-step Markdown explanations, answers to all assignment questions, inline visualizations, and final observations/limitations.
